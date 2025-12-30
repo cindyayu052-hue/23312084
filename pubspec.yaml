@@ -1,0 +1,34 @@
+name: tugas_cindy
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0 # Disesuaikan agar stabil dengan kebanyakan library
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  
+  # Library untuk AI Gemini
+  google_generative_ai: ^0.4.7
+  
+  # Library untuk State Management (Riverpod)
+  flutter_riverpod: ^2.5.1
+  
+  # Library untuk membaca file .env
+  flutter_dotenv: ^5.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Bagian ini sangat penting agar file .env terbaca oleh aplikasi
+  assets:
+    - .env
